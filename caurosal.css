@@ -1,0 +1,41 @@
+ 
+    body {
+      font-family: 'Poppins', sans-serif;
+     
+    }
+      nav {
+      background: #333;
+      color: #fff;
+      padding: 15px;
+    }
+    nav .container {
+      display: flex;
+      justify-content: space-between;
+      max-width: 1200px;
+      margin: 0 auto;
+      align-items: center;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+    }
+  .carousel-inner img {
+    width: 100%;
+    height: 400px;
+  }
+  footer {
+      background: #222;
+      color: #ddd;
+      padding: 20px;
+    }
+    .link{
+        
+        display: flex;
+        justify-content:end;
+    }
+  
